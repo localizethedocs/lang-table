@@ -78,26 +78,14 @@
     <tr>
       <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-code"><code>es_ES</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-name">
-        <div class="ltd-name-english">European Spanish</div>
-        <div class="ltd-name-native">Español Europeo</div>
+        <div class="ltd-name-english">Spanish</div>
+        <div class="ltd-name-native">Español</div>
       </div></td>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-region">Spain</div></td>
+      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-region">Spain<sup><a id="fnref1" href="#fn1">[1]</a></sup></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="crowdin-code"><code>es</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="crowdin-sym"><code>ES</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="rtd-code"><code>es</code></div></td>
       <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="rtd-name">Spanish</div></td>
-    </tr>
-    <tr>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-code"><code>es_MX</code></div></td>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-name">
-        <div class="ltd-name-english">Mexican Spanish</div>
-        <div class="ltd-name-native">Español Mexicano</div>
-      </div></td>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-region">Mexico</div></td>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="crowdin-code"><code>es-MX</code></div></td>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="crowdin-sym"><code>ES</code></div></td>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="rtd-code"><code>es_MX</code></div></td>
-      <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="rtd-name">Mexican Spanish</div></td>
     </tr>
     <tr>
       <td rowspan="1" colspan="1" align="center" style="text-align: center"><div class="ltd-code"><code>fa_IR</code></div></td>
@@ -426,3 +414,13 @@
   </tbody>
 </table>
 </div>
+
+---
+
+Footnotes:
+
+<ol>
+  <li id="fn1">
+    <p>The <code>es_ES</code> locale is used to represent <strong>neutral Spanish</strong>, which is not limited to the Spain dialect. <a href="#fnref1" title="Back to content">↩</a></p>
+  </li>
+</ol>
